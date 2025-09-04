@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+
+        <title>{% block title %}{% endblock %}</title>
+
+        {% block stylesheets %}
+        {% endblock %}
+
+        <link rel="stylesheet" href="{{ asset('style/style.css') }}">
+    </head>
+    <body>
+        <header>
+            {% include 'nav.html.twig' %}
+        </header>
+    {% block main %}{% endblock %}
+    </body>
+</html>
